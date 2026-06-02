@@ -1,0 +1,60 @@
+name: "Feature Request"
+description: "Request a new feature or improvement for the product."
+title: "[Feature] $summary"
+labels:
+  - feature-request
+  - needs-triage
+body:
+  - type: textarea
+    id: user_problem
+    attributes:
+      label: "User problem"
+      description: "Describe the problem or need before proposing a solution."
+      placeholder: "Example: It's hard to know when a level is complete without a clear progress indicator."
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: "Request summary"
+      description: "Summarize the requested feature or improvement."
+      placeholder: "Example: Add a level completion progress display"
+    validations:
+      required: true
+  - type: textarea
+    id: requested_behavior
+    attributes:
+      label: "Requested behavior"
+      description: "Explain what should happen when this feature is implemented."
+      placeholder: "Example: Show a progress bar that fills as the player completes objectives."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives or workarounds"
+      description: "Describe any alternatives you tried or considered."
+      placeholder: "Example: I tried counting objectives manually, but it was hard to keep track."
+  - type: dropdown
+    id: impact
+    attributes:
+      label: "Impact"
+      description: "How important is this improvement?"
+      options:
+        - label: "Nice to have"
+          value: "low"
+        - label: "Helpful"
+          value: "medium"
+        - label: "High impact"
+          value: "high"
+  - type: input
+    id: version
+    attributes:
+      label: "Version, commit, or build"
+      description: "Optional: app version, commit hash, or build identifier."
+      placeholder: "Example: v1.2.0 or unknown"
+  - type: attachments
+    id: attachments
+    attributes:
+      label: "Supporting evidence"
+      description: "Optional screenshots, mockups, or files that help explain the request."

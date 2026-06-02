@@ -1,0 +1,56 @@
+name: "Bug Report"
+description: "Report a reproducible bug with the product."
+title: "[Bug] $summary"
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: "Bug summary"
+      description: "Summarize the bug in a single sentence."
+      placeholder: "Example: Game freezes after collecting a power-up"
+    validations:
+      required: true
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: "Steps to reproduce"
+      description: "List the exact actions needed to reproduce the bug."
+      placeholder: "Example: 1. Open game 2. Start level 2 3. Collect power-up 4. Observe freeze"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect to happen?"
+      placeholder: "Example: The level should continue after collecting the power-up."
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: "Actual behavior"
+      description: "What happened instead?"
+      placeholder: "Example: The screen froze and input stopped responding."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Browser, device, or runtime environment"
+      description: "Optional: include browser, OS, device, or runtime details."
+      placeholder: "Example: Chrome 125 on macOS 14"
+  - type: input
+    id: version
+    attributes:
+      label: "Version, commit, or build"
+      description: "Optional: app version, commit hash, or build number."
+      placeholder: "Example: v1.2.0 or unknown"
+  - type: attachments
+    id: attachments
+    attributes:
+      label: "Supporting evidence"
+      description: "Optional screenshots, logs, or files that help reproduce the bug."

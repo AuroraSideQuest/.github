@@ -1,0 +1,33 @@
+name: "Product Feedback"
+description: "Share open-ended feedback, ideas, and product discussion."
+about: "Open-ended product feedback and improvement conversations."
+labels:
+  - feedback
+body:
+  - type: input
+    id: summary
+    attributes:
+      label: "Summary"
+      description: "Give a brief summary of your idea or feedback."
+      placeholder: "Example: Improve mobile touch targets for the game menu"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details"
+      description: "Describe your idea, observations, or feedback in more detail."
+      placeholder: "Example: The menu buttons are hard to tap on smaller phones, which makes level selection frustrating."
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: "Value or impact"
+      description: "Why is this idea important? Who does it help?"
+      placeholder: "Example: Better touch targets would reduce frustration and improve usability for mobile players."
+  - type: attachments
+    id: attachments
+    attributes:
+      label: "Supporting files"
+      description: "Optional screenshots or examples that help explain the feedback."

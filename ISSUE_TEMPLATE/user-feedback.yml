@@ -1,0 +1,62 @@
+name: "User Feedback"
+description: "Collect product feedback, usability notes, and general improvement ideas."
+title: "[Feedback] $summary"
+labels:
+  - feedback
+  - needs-triage
+body:
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: "Feedback type"
+      description: "Choose the kind of feedback you are sharing."
+      options:
+        - label: "Bug / problem"
+          value: "bug"
+        - label: "Feature idea"
+          value: "feature-idea"
+        - label: "Usability issue"
+          value: "usability"
+        - label: "General feedback"
+          value: "general-feedback"
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: "Short summary"
+      description: "Describe the issue or feedback in one sentence."
+      placeholder: "Example: Buttons are too small on mobile"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context or steps"
+      description: "What were you doing when this happened? Include steps, page, or environment details."
+      placeholder: "Example: I opened the game on mobile, tapped the confirm button, and the screen froze."
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect to happen?"
+      placeholder: "Example: The game should advance to the next level."
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: "Actual behavior"
+      description: "What happened instead?"
+      placeholder: "Example: The screen froze and the score did not update."
+  - type: input
+    id: version
+    attributes:
+      label: "Version, commit, or build"
+      description: "Optional: enter the app version, commit hash, or build identifier."
+      placeholder: "Example: v1.2.0 or unknown"
+  - type: attachments
+    id: attachments
+    attributes:
+      label: "Supporting evidence"
+      description: "Optional screenshots, logs, or files that help explain the feedback."
